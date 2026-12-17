@@ -1,0 +1,6 @@
+schema: spec-driven
+
+context: |
+  noether: subscription SaaS that helps companies understand, test and adjust
+  their Google Ads campaigns. Full-stack TypeScript with Postgres, one application.
+  Read docs/roadmap.md first: decisions, phases, reference case and open points.
